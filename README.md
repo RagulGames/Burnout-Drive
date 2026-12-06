@@ -22,3 +22,7 @@ RagulGames
 Project
 
 This repository contains the game project files and assets
+## Gameplay Video
+
+Watch the gameplay here:
+[Burnout Drive - YouTube](https://youtu.be/Ad5aAV9jig0?si=BUnLXIbSuqlZakoT)
